@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Branch Module | Employee Credit Society ERP | VM Compute</title>
+  <meta name="description"
+    content="VM Compute Branch Module for Employee Credit Cooperative Societies. Manage members, loans, deposits, recoveries, transactions and all branch operations in one platform.">
+  <meta name="keywords"
+    content="Branch Module, Employee Credit Society ERP, ECCS Branch Software, Cooperative Society Branch Management, Loan Module, Deposit Management, VM Compute">
+  <meta name="author" content="VM Compute Corps Pvt. Ltd.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.vmcompute.com/modules/branch/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" media="print"
+    onload="this.media='all'">
+  <noscript>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  </noscript>
+  <link rel="stylesheet" href="/assets/css/branch.css">
+  <link rel="preload" as="image" href="/assets/images/branch-dashboard.webp" type="image/webp">
+
+  <!-- Favicons & Apple Touch Icon -->
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/images/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/favicon-16x16.png">
+  <link rel="icon" href="/assets/images/favicon.ico">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta name="theme-color" content="#e11d2e">
+
+
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <a href="/" aria-label="VM Compute Home">
+          <img src="/assets/images/Logo.png" alt="VM Compute" width="300" height="53"
+            style="width:auto;max-width:220px;height:auto;display:block" fetchpriority="high" decoding="async">
+        </a>
+      </div>
+      <div class="header-right">
+        <a href="tel:+918655155550" class="phone-link" aria-label="Call us">
+          <span class="phone-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></span>
+          <span>86551 55550</span>
+        </a>
+        <a href="/#demo" class="btn-demo">Book a Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle menu" id="menuBtn">
+          <i class="fas fa-bars" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Main navigation" id="mainNav">
+    <div class="nav-inner">
+      <a href="/" class="main-nav-link" data-page="home">Home</a>
+      <a href="/solutions/" class="main-nav-link" data-page="solutions">Solutions</a>
+      <div class="nav-dropdown">
+        <a href="#" class="main-nav-link modules-link" data-page="modules" onclick="return false;">
+          Modules <i class="fas fa-chevron-down" aria-hidden="true"></i>
+        </a>
+        <div class="modules-dropdown">
+          <a href="/modules/branch/" class="dropdown-link">Branch Module</a>
+          <a href="/modules/hq/" class="dropdown-link">HQ Module</a>
+        </div>
+      </div>
+      <a href="/about-us/" class="main-nav-link" data-page="about">About Us</a>
+    </div>
+  </nav>
+
+  <main>
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/">Home</a><span>›</span>
+      <a href="/modules/branch/">Modules</a><span>›</span>
+      <span class="current">Branch Module</span>
+    </nav>
+
+    <section class="branch-hero">
+      <div>
+        <h1>Branch Module</h1>
+        <p class="subtitle">Complete Branch Operations in One Integrated Platform</p>
+        <div class="underline"></div>
+        <p class="branch-hero-desc">
+          Digitize and manage all branch level operations efficiently with our comprehensive
+          Branch Module designed for Employee Credit Cooperative Societies.
+        </p>
+        <div class="branch-benefits">
+          <div class="benefit-item">
+            <div class="benefit-icon green"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+            <div>
+              <strong>Secure &amp; Reliable</strong>
+              <span>Data security with role based access control</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon blue"><i class="fas fa-bolt" aria-hidden="true"></i></div>
+            <div>
+              <strong>End to End Automation</strong>
+              <span>Automate branch operations and reduce manual work</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon purple"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
+            <div>
+              <strong>Real-time Insights</strong>
+              <span>Get real-time reports and performance dashboards</span>
+            </div>
+          </div>
+          <div class="benefit-item">
+            <div class="benefit-icon orange"><i class="fas fa-headset" aria-hidden="true"></i></div>
+            <div>
+              <strong>Better Member Service</strong>
+              <span>Faster transactions and improved member satisfaction</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="branch-dash">
+        <picture>
+          <source type="image/webp" srcset="/assets/images/branch-dashboard-600.webp 600w,
+                    /assets/images/branch-dashboard.webp 900w,
+                    /assets/images/branch-dashboard-1200.webp 1200w" sizes="(max-width: 768px) 100vw, 55vw">
+          <img src="/assets/images/branch-dashboard.png"
+            alt="VM Compute Branch Module dashboard – members, loans, deposits, recovery and branch operations for Employee Credit Society ERP"
+            width="900" height="520" loading="eager" decoding="async" fetchpriority="high">
+        </picture>
+      </div>
+    </section>
+
+    <section class="modules-section" aria-label="Branch modules">
+      <div class="mod-grid">
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon g"><i class="fas fa-users" aria-hidden="true"></i></div>
+            <div>
+              <h3>Customer</h3>
+              <p class="mod-desc">Manage members, accounts and KYC information.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Member Registration</li>
+            <li>KYC Verification</li>
+            <li>Account Opening</li>
+            <li>Member Search</li>
+            <li>Bulk Operations</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon o"><i class="fas fa-hand-holding-usd" aria-hidden="true"></i></div>
+            <div>
+              <h3>Loan Module</h3>
+              <p class="mod-desc">End to end loan management and processing.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Loan Application</li>
+            <li>Eligibility & Verification</li>
+            <li>Sanction & Disbursement</li>
+            <li>Loan Repayment</li>
+            <li>Loan Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon p"><i class="fas fa-share-alt" aria-hidden="true"></i></div>
+            <div>
+              <h3>Share</h3>
+              <p class="mod-desc">Manage share accounts and transactions.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Share Account</li>
+            <li>Share Allotment</li>
+            <li>Share Transfer</li>
+            <li>Share Dividend</li>
+            <li>Share Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon c"><i class="fas fa-calendar-check" aria-hidden="true"></i></div>
+            <div>
+              <h3>CMTD</h3>
+              <p class="mod-desc">Cumulative Monthly Thrift Deposit management.</p>
+            </div>
+          </div>
+          <ul>
+            <li>CMTD Account</li>
+            <li>Monthly Contributions</li>
+            <li>Account Statement</li>
+            <li>Interest Calculation</li>
+            <li>CMTD Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon b"><i class="fas fa-university" aria-hidden="true"></i></div>
+            <div>
+              <h3>Deposit</h3>
+              <p class="mod-desc">Manage all types of deposit schemes and accounts.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Savings Account</li>
+            <li>Fixed Deposit (FD)</li>
+            <li>Recurring Deposit (RD)</li>
+            <li>MIS / DDS / LBS / FDA / FDS</li>
+            <li>Deposit Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon pk"><i class="fas fa-cloud-upload-alt" aria-hidden="true"></i></div>
+            <div>
+              <h3>Recovery Upload</h3>
+              <p class="mod-desc">Bulk recovery upload and posting.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Upload Recovery File</li>
+            <li>Data Validation</li>
+            <li>Recovery Posting</li>
+            <li>Error Log</li>
+            <li>Recovery Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon c"><i class="fas fa-exchange-alt" aria-hidden="true"></i></div>
+            <div>
+              <h3>Account Transfer</h3>
+              <p class="mod-desc">Transfer accounts in and out between branches.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Transfer In</li>
+            <li>Transfer Out</li>
+            <li>Approval Workflow</li>
+            <li>Transfer Tracking</li>
+            <li>Transfer Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon p"><i class="fas fa-lock" aria-hidden="true"></i></div>
+            <div>
+              <h3>SRS Account Closing</h3>
+              <p class="mod-desc">SRS account closure and settlement.</p>
+            </div>
+          </div>
+          <ul>
+            <li>SRS Closure Request</li>
+            <li>Final Settlement</li>
+            <li>Approval & Authorization</li>
+            <li>Closure Posting</li>
+            <li>SRS Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon o"><i class="fas fa-file-invoice" aria-hidden="true"></i></div>
+            <div>
+              <h3>Vouchers</h3>
+              <p class="mod-desc">Create and manage all financial vouchers.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Payment Voucher</li>
+            <li>Receipt Voucher</li>
+            <li>Journal Voucher</li>
+            <li>Contra Voucher</li>
+            <li>Voucher Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon g"><i class="fas fa-clipboard-list" aria-hidden="true"></i></div>
+            <div>
+              <h3>Suspense Clearance</h3>
+              <p class="mod-desc">Identify and clear suspense entries.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Suspense List</li>
+            <li>Clearance Entry</li>
+            <li>Approval Workflow</li>
+            <li>Adjustment History</li>
+            <li>Suspense Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon b"><i class="fas fa-hands-helping" aria-hidden="true"></i></div>
+            <div>
+              <h3>Paying Surety Refund</h3>
+              <p class="mod-desc">Process surety refund payments.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Surety Details</li>
+            <li>Refund Processing</li>
+            <li>Approval Workflow</li>
+            <li>Payment Voucher</li>
+            <li>Refund Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon pk"><i class="fas fa-rupee-sign" aria-hidden="true"></i></div>
+            <div>
+              <h3>Excess Amount Refund</h3>
+              <p class="mod-desc">Refund excess amounts to members.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Excess Amount List</li>
+            <li>Refund Processing</li>
+            <li>Approval Workflow</li>
+            <li>Payment Voucher</li>
+            <li>Refund Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon o"><i class="fas fa-gift" aria-hidden="true"></i></div>
+            <div>
+              <h3>Rewards</h3>
+              <p class="mod-desc">Manage member rewards and schemes.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Reward Schemes</li>
+            <li>Member Rewards</li>
+            <li>Points Management</li>
+            <li>Reward Redemption</li>
+            <li>Reward Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon c"><i class="fas fa-university" aria-hidden="true"></i></div>
+            <div>
+              <h3>Bank Reconciliation</h3>
+              <p class="mod-desc">Reconcile branch bank accounts.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Bank Statement Import</li>
+            <li>Auto Reconciliation</li>
+            <li>Manual Reconciliation</li>
+            <li>Reconciliation Report</li>
+            <li>Outstanding Items</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon g"><i class="fas fa-vote-yea" aria-hidden="true"></i></div>
+            <div>
+              <h3>Election</h3>
+              <p class="mod-desc">Manage society elections and voting.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Election Setup</li>
+            <li>Voter Management</li>
+            <li>Nomination</li>
+            <li>Voting Process</li>
+            <li>Election Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon p"><i class="fas fa-user-tie" aria-hidden="true"></i></div>
+            <div>
+              <h3>Staff</h3>
+              <p class="mod-desc">Manage branch staff and departments.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Staff Master</li>
+            <li>Department</li>
+            <li>Roles & Permissions</li>
+            <li>Attendance</li>
+            <li>Staff Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon o"><i class="fas fa-file-invoice-dollar" aria-hidden="true"></i></div>
+            <div>
+              <h3>TDS</h3>
+              <p class="mod-desc">Manage TDS deductions and compliance.</p>
+            </div>
+          </div>
+          <ul>
+            <li>TDS Deduction</li>
+            <li>Challan Generation</li>
+            <li>TDS Returns</li>
+            <li>TDS Certificates</li>
+            <li>TDS Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+        <article class="mod-card">
+          <div class="mod-card-top">
+            <div class="mod-icon b"><i class="fas fa-chart-bar" aria-hidden="true"></i></div>
+            <div>
+              <h3>HQ Reports</h3>
+              <p class="mod-desc">Generate and share HQ reports.</p>
+            </div>
+          </div>
+          <ul>
+            <li>Branch Performance</li>
+            <li>Financial Reports</li>
+            <li>Operation Reports</li>
+            <li>Statutory Reports</li>
+            <li>Custom Reports</li>
+          </ul>
+          <a href="#" class="mod-link">View Module <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="branch-cta">
+      <div class="branch-cta-inner">
+        <div class="branch-cta-left">
+          <div class="branch-cta-icon"><i class="fas fa-laptop" aria-hidden="true"></i></div>
+          <div>
+            <h3>Streamline your branch operations and serve members better</h3>
+            <p>Our Branch Module empowers your staff with the right tools and real-time insights.</p>
+          </div>
+        </div>
+        <div class="branch-cta-btns">
+          <a href="/modules/branch/" class="btn-dark-outline">Explore Dashboard</a>
+          <a href="/#demo" class="btn-cta-red">Book a Demo</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="logo"><span class="logo-icon">VM</span> COMPUTE</a>
+          <p>Technology partner for Employee Credit Cooperative Societies. ERP, Infrastructure, Licensing &amp; Security
+            – all under one roof.</p>
+          <div class="footer-contact">
+            <div><i class="fas fa-phone-alt" style="margin-right:6px;color:var(--primary)" aria-hidden="true"></i> <a
+                href="tel:+918655155550">86551 55550</a></div>
+            <div><i class="fas fa-envelope" style="margin-right:6px;color:var(--primary)" aria-hidden="true"></i> <a
+                href="mailto:contact@vmcompute.com">contact@vmcompute.com</a></div>
+            <div><i class="fas fa-globe" style="margin-right:6px;color:var(--primary)" aria-hidden="true"></i> <a
+                href="https://www.vmcompute.com">vmcompute.com</a></div>
+          </div>
+        </div>
+        <div>
+          <h4>ECCS ERP</h4>
+          <ul class="footer-links">
+            <li><a href="/modules/branch/">Branch Module</a></li>
+            <li><a href="/modules/hq/">HQ Module</a></li>
+            <li><a href="/solutions/">Solutions</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Infrastructure</h4>
+          <ul class="footer-links">
+            <li><a href="/solutions/#infrastructure">Server Supply</a></li>
+            <li><a href="/solutions/#infrastructure">Network Configuration</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Licensing</h4>
+          <ul class="footer-links">
+            <li><a href="/solutions/#licensing">Microsoft Licensing</a></li>
+            <li><a href="/solutions/#licensing">Oracle Database</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="/about-us/">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 VM Compute Corps Pvt. Ltd. All Rights Reserved.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/branch.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,173 @@
+/* 404 page */
+:root {
+  --primary: #e11d2e;
+  --primary-dark: #c01625;
+  --dark: #0f172a;
+  --gray-100: #f1f5f9;
+  --gray-200: #e2e8f0;
+  --gray-500: #64748b;
+  --gray-600: #475569;
+  --gray-700: #334155;
+  --text: #1e293b;
+  --shadow: 0 4px 24px rgba(15, 23, 42, 0.08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+a { text-decoration: none; color: inherit; transition: 0.2s; }
+
+.site-header {
+  background: #fff;
+  border-bottom: 1px solid var(--gray-100);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.header-inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 72px;
+  gap: 20px;
+}
+.logo-wrap img { max-width: 220px; height: auto; display: block; }
+.header-right { display: flex; align-items: center; gap: 20px; }
+.phone-link {
+  display: flex; align-items: center; gap: 9px;
+  font-weight: 600; font-size: 0.95rem; color: var(--dark);
+}
+.phone-icon {
+  width: 36px; height: 36px; border-radius: 50%;
+  background: #eef4ff; color: #1456d9;
+  display: flex; align-items: center; justify-content: center;
+}
+.btn-demo {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 11px 24px; background: var(--primary); color: #fff;
+  border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+  box-shadow: 0 4px 14px rgba(225,29,46,0.25);
+}
+.btn-demo:hover { background: var(--primary-dark); color: #fff; }
+
+.site-nav {
+  background: #fff; border-bottom: 1px solid var(--gray-100);
+}
+.site-nav .nav-inner {
+  max-width: 1400px; margin: 0 auto; padding: 0 30px;
+  display: flex; justify-content: center; align-items: center; gap: 4px;
+}
+.main-nav-link {
+  padding: 16px 20px; color: var(--gray-700);
+  font-size: 0.95rem; font-weight: 500;
+}
+.main-nav-link:hover { color: var(--primary); }
+
+/* 404 content */
+.error-main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 24px;
+  background: linear-gradient(180deg, #f8fafc 0%, #fff 50%, #fef7f7 100%);
+}
+.error-box {
+  text-align: center;
+  max-width: 560px;
+}
+.error-code {
+  font-size: clamp(6rem, 18vw, 9rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--primary);
+  letter-spacing: -0.04em;
+  opacity: 0.9;
+}
+.error-code span {
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+.error-box h1 {
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  font-weight: 800;
+  color: var(--dark);
+  margin: 12px 0 12px;
+}
+.error-box p {
+  font-size: 1.02rem;
+  color: var(--gray-600);
+  margin-bottom: 28px;
+  line-height: 1.7;
+}
+.error-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 36px;
+}
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 2px solid transparent;
+}
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+.btn-primary:hover { background: var(--primary-dark); color: #fff; }
+.btn-outline {
+  background: #fff;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+.btn-outline:hover { background: #fff1f2; }
+
+.error-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+.error-links a {
+  color: var(--gray-600);
+  font-weight: 500;
+}
+.error-links a:hover { color: var(--primary); }
+
+.footer {
+  background: var(--dark);
+  color: rgba(255,255,255,0.75);
+  padding: 28px 24px;
+  text-align: center;
+  font-size: 0.88rem;
+}
+.footer a { color: #fff; }
+.footer a:hover { color: var(--primary); }
+
+@media (max-width: 640px) {
+  .phone-link span:last-child { display: none; }
+  .site-nav { display: none; }
+  .header-inner { padding: 0 16px; min-height: 64px; }
+  .logo-wrap img { max-width: 160px; }
+}
